@@ -4,7 +4,7 @@ import Page1content from './Page1content'
 
 const Section1 = (props) => {
   return (
-    <div className='h-screen w-full bg-white'>
+    <div className='h-screen w-full'>
       <Navbar />
       <Page1content  users={props.users}/>
     </div>
@@ -12,4 +12,3 @@ const Section1 = (props) => {
 }
 
 export default Section1
-Section1
