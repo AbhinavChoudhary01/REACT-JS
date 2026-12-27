@@ -8,7 +8,7 @@ const LeftContext = () => {
         <h3 className='mb-8 text-7xl font-bold'>Prospective <br/><span className='text-gray-500 italic'>customer</span><br/> Segmentation </h3>
         <p className='text-2xl font-medium text-gray-500'>Dependings on customer satisfaction and access to banking products, potential target audience can be divide into three groups </p>
       </div>
-      <div className='text-9xl mt-60 '>
+      <div className='text-9xl mt-20 '>
         <i class="ri-arrow-right-up-line"></i>
       </div>
     </div>
