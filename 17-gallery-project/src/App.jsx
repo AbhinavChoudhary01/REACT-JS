@@ -45,8 +45,8 @@ const App = () => {
       </span>
 
       <div className='flex flex-col gap-1'>
-        <span className='w-5 h-[2px] bg-white'></span>
-        <span className='w-5 h-[2px] bg-white'></span>
+        <span className='w-5 h-0.5 bg-white'></span>
+        <span className='w-5 h-0.5 bg-white'></span>
       </div>
 
   </div>
